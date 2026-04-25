@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contrato de Compra - AKATSUKI SHOP</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 4px solid #667eea;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .header h2 {
+            color: #764ba2;
+            font-size: 1.3em;
+            font-weight: normal;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+        }
+
+        .section-title {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .terms-content {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .terms-content h3 {
+            color: #764ba2;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .terms-content p {
+            color: #555;
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        .terms-content ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        .terms-content li {
+            color: #555;
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .highlight-box strong {
+            color: #d32f2f;
+            font-size: 1.1em;
+        }
+
+        .checkbox-group {
+            margin: 20px 0;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            border: 2px solid #ddd;
+            transition: all 0.3s;
+        }
+
+        .checkbox-item:hover {
+            border-color: #667eea;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin-right: 15px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .checkbox-item label {
+            cursor: pointer;
+            color: #333;
+            font-weight: normal;
+        }
+
+        .signature-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .signature-box {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px dashed #667eea;
+        }
+
+        .signature-box h4 {
+            color: #667eea;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .signature-canvas {
+            width: 100%;
+            height: 150px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            cursor: crosshair;
+            background: white;
+        }
+
+        .signature-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            flex: 1;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+            flex: 1;
+        }
+
+        .btn-secondary:hover {
+            background: #5a6268;
+        }
+
+        .btn-success {
+            background: #28a745;
+            color: white;
+            width: 100%;
+            margin-top: 30px;
+            padding: 18px;
+            font-size: 1.2em;
+        }
+
+        .btn-success:hover {
+            background: #218838;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(40, 167, 69, 0.4);
+        }
+
+        .thank-you {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .thank-you h2 {
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+
+        .thank-you p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .contact-item {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+
+        .contact-item strong {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 1.1em;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #ddd;
+            color: #666;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                max-width: 100%;
+            }
+            .btn {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .signature-section {
+                grid-template-columns: 1fr;
+            }
+            .container {
+                padding: 20px;
+            }
+            .header h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎴 AKATSUKI SHOP 🎴</h1>
+            <h2>Contrato de Compra e Venda de Produto Digital</h2>
+        </div>
+
+        <!-- DADOS DO COMPRADOR -->
+        <div class="section">
+            <div class="section-title">📋 Dados do Comprador</div>
+            <div class="form-group">
+                <label for="nome">Nome Completo *</label>
+                <input type="text" id="nome" required>
+            </div>
+            <div class="form-group">
+                <label for="cpf">CPF/CNPJ *</label>
+                <input type="text" id="cpf" required>
+            </div>
+            <div class="form-group">
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="telefone">Telefone/WhatsApp *</label>
+                <input type="tel" id="telefone" required>
+            </div>
+            <div class="form-group">
+                <label for="endereco">Endereço Completo</label>
+                <input type="text" id="endereco">
+            </div>
+            <div class="form-group">
+                <label for="cidade">Cidade/Estado</label>
+                <input type="text" id="cidade">
+            </div>
+            <div class="form-group">
+                <label for="cep">CEP</label>
+                <input type="text" id="cep">
+            </div>
+        </div>
+
+        <!-- DADOS DO PRODUTO -->
+        <div class="section">
+            <div class="section-title">🛒 Dados do Produto</div>
+            <div class="form-group">
+                <label for="produto">Produto Adquirido *</label>
+                <input type="text" id="produto" required>
+            </div>
+            <div class="form-group">
+                <label for="valor">Valor da Compra (R$) *</label>
+                <input type="text" id="valor" required>
+            </div>
+            <div class="form-group">
+                <label for="data">Data da Compra *</label>
+                <input type="date" id="data" required>
+            </div>
+            <div class="form-group">
+                <label for="pagamento">Forma de Pagamento *</label>
+                <input type="text" id="pagamento" required>
+            </div>
+            <div class="form-group">
+                <label for="pedido">Número do Pedido</label>
+                <input type="text" id="pedido">
+            </div>
+        </div>
+
+        <!-- TERMOS E CONDIÇÕES -->
+        <div class="section">
+            <div class="section-title">📜 Termos e Condições de Compra</div>
+            
+            <div class="terms-content">
+                <h3>1. OBJETO DO CONTRATO</h3>
+                <p>1.1. O presente contrato tem por objeto a compra e venda de produto digital (script/sistema) desenvolvido pela AKATSUKI SHOP, conforme especificações descritas no momento da compra.</p>
+                <p>1.2. O produto será entregue em formato digital, através de download ou acesso remoto, conforme acordado entre as partes.</p>
+
+                <h3>2. DIREITOS E OBRIGAÇÕES DO COMPRADOR</h3>
+                <p>2.1. O COMPRADOR terá direito ao uso do produto digital adquirido, conforme licença de uso concedida.</p>
+                <p>2.2. O COMPRADOR compromete-se a não revender, redistribuir, compartilhar ou disponibilizar o produto a terceiros sem autorização expressa da AKATSUKI SHOP.</p>
+                <p>2.3. O COMPRADOR é responsável por manter suas credenciais de acesso em segurança e não compartilhá-las com terceiros.</p>
+                <p>2.4. O COMPRADOR deve testar o produto imediatamente após a entrega e reportar quaisquer problemas técnicos dentro do prazo de garantia.</p>
+
+                <h3>3. DIREITOS E OBRIGAÇÕES DA AKATSUKI SHOP</h3>
+                <p>3.1. A AKATSUKI SHOP compromete-se a entregar o produto digital em perfeitas condições de funcionamento, conforme especificações descritas.</p>
+                <p>3.2. A AKATSUKI SHOP fornecerá suporte técnico para instalação e configuração inicial do produto, conforme termos acordados.</p>
+                <p>3.3. A AKATSUKI SHOP garante que o produto está livre de vírus, malware ou qualquer código malicioso.</p>
+
+                <div class="highlight-box">
+                    <h3>⚠️ 4. POLÍTICA DE REEMBOLSO E GARANTIA</h3>
+                    <p><strong>4.1. IMPORTANTE: Por se tratar de produto digital, NÃO HAVERÁ REEMBOLSO após a entrega, instalação e confirmação de funcionamento do produto.</strong></p>
+                    <p>4.2. O prazo de garantia para reportar problemas técnicos é de 7 (sete) dias corridos a partir da data de entrega.</p>
+                    <p><strong>4.3. Após a gravação, teste e confirmação de funcionamento do produto, o COMPRADOR declara estar ciente de que NÃO SERÁ POSSÍVEL SOLICITAR REEMBOLSO, conforme Art. 49 do Código de Defesa do Consumidor (CDC), que prevê exceção ao direito de arrependimento para produtos digitais já entregues e utilizados.</strong></p>
+                    <p>4.4. A garantia cobre apenas defeitos de fabricação ou funcionamento do produto, não incluindo:</p>
+                    <ul>
+                        <li>Problemas causados por má configuração do servidor/sistema do comprador</li>
+                        <li>Incompatibilidade com outros scripts/sistemas não informados previamente</li>
+                        <li>Modificações realizadas pelo comprador no código original</li>
+                        <li>Problemas de hospedagem ou infraestrutura do comprador</li>
+                    </ul>
+                </div>
+
+                <h3>5. PROPRIEDADE INTELECTUAL</h3>
+                <p>5.1. Todos os direitos autorais e de propriedade intelectual do produto pertencem exclusivamente à AKATSUKI SHOP.</p>
+                <p>5.2. A compra concede apenas licença de uso, não transferindo a propriedade do código-fonte ou direitos de revenda.</p>
+                <p>5.3. É expressamente proibido:</p>
+                <ul>
+                    <li>Descompilar, fazer engenharia reversa ou modificar o código com intenção de revenda</li>
+                    <li>Remover marcas, créditos ou sistemas de autenticação do produto</li>
+                    <li>Comercializar ou distribuir cópias do produto</li>
+                </ul>
+
+                <h3>6. PROTEÇÃO DE DADOS (LGPD)</h3>
+                <p>6.1. A AKATSUKI SHOP compromete-se a proteger os dados pessoais do COMPRADOR conforme Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).</p>
+                <p>6.2. Os dados coletados serão utilizados exclusivamente para:</p>
+                <ul>
+                    <li>Processamento da compra e entrega do produto</li>
+                    <li>Suporte técnico e comunicação relacionada ao produto</li>
+                    <li>Envio de atualizações e informações sobre novos produtos (opcional)</li>
+                </ul>
+
+                <h3>7. CÓDIGO DE DEFESA DO CONSUMIDOR</h3>
+                <p>7.1. Este contrato está em conformidade com o Código de Defesa do Consumidor (Lei nº 8.078/1990).</p>
+                <p>7.2. Conforme Art. 49 do CDC, o direito de arrependimento (7 dias) NÃO SE APLICA a produtos digitais já entregues e utilizados.</p>
+
+                <h3>8. SUPORTE TÉCNICO</h3>
+                <p>8.1. O COMPRADOR terá direito a suporte técnico para instalação, configuração inicial e correção de bugs comprovados.</p>
+                <p>8.2. O suporte será prestado através dos canais oficiais da AKATSUKI SHOP (Discord, WhatsApp, E-mail).</p>
+                <p>8.3. O prazo de resposta do suporte é de até 48 horas úteis.</p>
+            </div>
+        </div>
+
+        <!-- DECLARAÇÃO DE CIÊNCIA -->
+        <div class="section">
+            <div class="section-title">✅ Declaração de Ciência e Concordância</div>
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check1" required>
+                    <label for="check1">Li e compreendi todos os termos e condições deste contrato.</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check2" required>
+                    <label for="check2">Estou ciente de que, por se tratar de produto digital, <strong>NÃO HAVERÁ REEMBOLSO</strong> após a entrega, instalação, teste e confirmação de funcionamento do produto.</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check3" required>
+                    <label for="check3">Compreendo que o prazo para reportar problemas técnicos é de 7 (sete) dias corridos após a entrega.</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check4" required>
+                    <label for="check4">Concordo com a Política de Privacidade e Proteção de Dados da AKATSUKI SHOP.</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check5" required>
+                    <label for="check5">Comprometo-me a não compartilhar, revender ou distribuir o produto adquirido.</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="check6" required>
+                    <label for="check6">Estou ciente das limitações de responsabilidade e condições de garantia.</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- ASSINATURAS -->
+        <div class="section">
+            <div class="section-title">✍️ Assinaturas</div>
+            <div class="signature-section">
+                <div class="signature-box">
+                    <h4>Assinatura do Comprador</h4>
+                    <canvas id="signatureComprador" class="signature-canvas"></canvas>
+                    <div class="signature-buttons">
+                        <button class="btn btn-secondary" onclick="clearSignature('signatureComprador')">Limpar</button>
+                    </div>
+                    <div class="form-group" style="margin-top: 15px;">
+                        <label>Data:</label>
+                        <input type="date" id="dataAssinaturaComprador">
+                    </div>
+                </div>
+                <div class="signature-box">
+                    <h4>Assinatura AKATSUKI SHOP</h4>
+                    <canvas id="signatureAkatsuki" class="signature-canvas"></canvas>
+                    <div class="signature-buttons">
+                        <button class="btn btn-secondary" onclick="clearSignature('signatureAkatsuki')">Limpar</button>
+                    </div>
+                    <div class="form-group" style="margin-top: 15px;">
+                        <label>Data:</label>
+                        <input type="date" id="dataAssinaturaAkatsuki">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOTÕES DE AÇÃO -->
+        <button class="btn btn-success" onclick="gerarPDF()">📄 Gerar e Baixar Contrato em PDF</button>
+        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;" onclick="enviarEmail()">📧 Enviar Contrato por E-mail</button>
+
+        <!-- AGRADECIMENTO -->
+        <div class="thank-you">
+            <h2>🎉 OBRIGADO POR COMPRAR NA AKATSUKI SHOP! 🎉</h2>
+            <p>Agradecemos pela confiança em nossos produtos e serviços. Estamos comprometidos em fornecer a melhor experiência possível e suporte de qualidade.</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>📧 E-mail</strong>
+                    suporte@akatsukishop.com
+                </div>
+                <div class="contact-item">
+                    <strong>💬 Discord</strong>
+                    discord.gg/akatsuki
+                </div>
+                <div class="contact-item">
+                    <strong>📱 WhatsApp</strong>
+                    (00) 00000-0000
+                </div>
+                <div class="contact-item">
+                    <strong>🌐 Website</strong>
+                    www.akatsukishop.com
+                </div>
+            </div>
+            
+            <p style="margin-top: 20px; font-size: 0.9em;">Horário de Atendimento: Segunda a Sexta, 9h às 18h (Horário de Brasília)</p>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <p><strong>AKATSUKI SHOP</strong> - Produtos Digitais de Qualidade</p>
+            <p>© 2024 - Todos os direitos reservados</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Este contrato está em conformidade com a LGPD, CDC e Marco Civil da Internet</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script>
+        // Configuração das assinaturas
+        const canvases = ['signatureComprador', 'signatureAkatsuki'];
+        const signatureData = {};
+
+        canvases.forEach(canvasId => {
+            const canvas = document.getElementById(canvasId);
+            const ctx = canvas.getContext('2d');
+            let isDrawing = false;
+            let lastX = 0;
+            let lastY = 0;
+
+            // Ajusta o tamanho do canvas
+            canvas.width = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+
+            canvas.addEventListener('mousedown', (e) => {
+                isDrawing = true;
+                [lastX, lastY] = [e.offsetX, e.offsetY];
+            });
+
+            canvas.addEventListener('mousemove', (e) => {
+                if (!isDrawing) return;
+                ctx.beginPath();
+                ctx.moveTo(lastX, lastY);
+                ctx.lineTo(e.offsetX, e.offsetY);
+                ctx.strokeStyle = '#000';
+                ctx.lineWidth = 2;
+                ctx.lineCap = 'round';
+                ctx.stroke();
+                [lastX, lastY] = [e.offsetX, e.offsetY];
+            });
+
+            canvas.addEventListener('mouseup', () => {
+                isDrawing = false;
+                signatureData[canvasId] = canvas.toDataURL();
+            });
+
+            canvas.addEventListener('mouseleave', () => {
+                isDrawing = false;
+            });
+
+            // Suporte touch para mobile
+            canvas.addEventListener('touchstart', (e) => {
+                e.preventDefault();
+                const touch = e.touches[0];
+                const rect = canvas.getBoundingClientRect();
+                isDrawing = true;
+                [lastX, lastY] = [touch.clientX - rect.left, touch.clientY - rect.top];
+            });
+
+            canvas.addEventListener('touchmove', (e) => {
+                e.preventDefault();
+                if (!isDrawing) return;
+                const touch = e.touches[0];
+                const rect = canvas.getBoundingClientRect();
+                const x = touch.clientX - rect.left;
+                const y = touch.clientY - rect.top;
+                ctx.beginPath();
+                ctx.moveTo(lastX, lastY);
+                ctx.lineTo(x, y);
+                ctx.strokeStyle = '#000';
+                ctx.lineWidth = 2;
+                ctx.lineCap = 'round';
+                ctx.stroke();
+                [lastX, lastY] = [x, y];
+            });
+
+            canvas.addEventListener('touchend', () => {
+                isDrawing = false;
+                signatureData[canvasId] = canvas.toDataURL();
+            });
+        });
+
+        function clearSignature(canvasId) {
+            const canvas = document.getElementById(canvasId);
+            const ctx = canvas.getContext('2d');
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            signatureData[canvasId] = null;
+        }
+
+        function validarFormulario() {
+            const campos = ['nome', 'cpf', 'email', 'telefone', 'produto', 'valor', 'data', 'pagamento'];
+            for (let campo of campos) {
+                if (!document.getElementById(campo).value) {
+                    alert(`Por favor, preencha o campo: ${campo}`);
+                    return false;
+                }
+            }
+
+            const checkboxes = ['check1', 'check2', 'check3', 'check4', 'check5', 'check6'];
+            for (let checkbox of checkboxes) {
+                if (!document.getElementById(checkbox).checked) {
+                    alert('Por favor, marque todas as declarações de ciência.');
+                    return false;
+                }
+            }
+
+            if (!signatureData['signatureComprador']) {
+                alert('Por favor, assine o contrato (Assinatura do Comprador).');
+                return false;
+            }
+
+            return true;
+        }
+
+        async function gerarPDF() {
+            if (!validarFormulario()) return;
+
+            alert('Gerando PDF... Por favor, aguarde.');
+
+            const { jsPDF } = window.jspdf;
+            const pdf = new jsPDF('p', 'mm', 'a4');
+            
+            const container = document.querySelector('.container');
+            const canvas = await html2canvas(container, {
+                scale: 2,
+                useCORS: true,
+                logging: false
+            });
+
+            const imgData = canvas.toDataURL('image/png');
+            const imgWidth = 210;
+            const pageHeight = 297;
+            const imgHeight = (canvas.height * imgWidth) / canvas.width;
+            let heightLeft = imgHeight;
+            let position = 0;
+
+            pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight);
+            heightLeft -= pageHeight;
+
+            while (heightLeft >= 0) {
+                position = heightLeft - imgHeight;
+                pdf.addPage();
+                pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight);
+                heightLeft -= pageHeight;
+            }
+
+            const nomeComprador = document.getElementById('nome').value;
+            const dataAtual = new Date().toLocaleDateString('pt-BR');
+            pdf.save(`Contrato_AKATSUKI_${nomeComprador.replace(/\s/g, '_')}_${dataAtual}.pdf`);
+
+            alert('PDF gerado com sucesso!');
+        }
+
+        function enviarEmail() {
+            if (!validarFormulario()) return;
+
+            const nome = document.getElementById('nome').value;
+            const email = document.getElementById('email').value;
+            const produto = document.getElementById('produto').value;
+            const valor = document.getElementById('valor').value;
+
+            const assunto = `Contrato de Compra - ${produto} - ${nome}`;
+            const corpo = `
+Olá,
+
+Segue em anexo o contrato de compra do produto digital adquirido na AKATSUKI SHOP.
+
+DADOS DA COMPRA:
+- Comprador: ${nome}
+- Produto: ${produto}
+- Valor: R$ ${valor}
+- Data: ${document.getElementById('data').value}
+
+Por favor, guarde este documento em local seguro.
+
+Atenciosamente,
+AKATSUKI SHOP
+            `.trim();
+
+            // Abre o cliente de e-mail padrão
+            window.location.href = `mailto:alexandre424augusto@gmail.com?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(corpo)}`;
+
+            alert('Cliente de e-mail aberto! Por favor, anexe o PDF gerado e envie o e-mail.');
+        }
+
+        // Define data atual nos campos de data de assinatura
+        window.onload = function() {
+            const hoje = new Date().toISOString().split('T')[0];
+            document.getElementById('data').value = hoje;
+            document.getElementById('dataAssinaturaComprador').value = hoje;
+            document.getElementById('dataAssinaturaAkatsuki').value = hoje;
+        };
+    </script>
+</body>
+</html>
